@@ -1,0 +1,80 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace "my.dinesh.hungervalley"
+//    signingConfigs {
+//        MyConfig {
+//            keyAlias = 'HungerValleyKey'
+//            storePassword '9690404890'
+//            storeFile file('F:\\HungerValleyKey.jks')
+//            keyPassword '9690404890'
+//        }
+//    }
+    compileSdkVersion 35
+    defaultConfig {
+        applicationId "my.dinesh.hungervalley"
+        minSdkVersion 23
+        targetSdkVersion 35
+        versionCode 20
+        versionName "2.9"
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        //signingConfig signingConfigs.MyConfig
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        targetCompatibility = '1.8'
+        sourceCompatibility = '1.8'
+    }
+
+    buildFeatures {
+        viewBinding true
+    }
+}
+
+dependencies {
+    implementation 'com.github.smarteist:Android-Image-Slider:1.4.0'
+    implementation fileTree(include: ['*.jar'], dir: 'libs')
+    implementation 'androidx.appcompat:appcompat:1.7.1'
+    implementation 'com.android.support:appcompat-v7:'
+    implementation 'com.google.firebase:firebase-messaging:25.0.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.2.1'
+    implementation 'com.google.android.material:material:1.13.0'
+    implementation 'androidx.annotation:annotation:1.9.1'
+    implementation 'androidx.lifecycle:lifecycle-extensions:2.2.0'
+    implementation 'androidx.legacy:legacy-support-v4:1.0.0'
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test:runner:1.7.0'
+    androidTestImplementation 'androidx.test.ext:junit:1.3.0'
+    implementation 'com.squareup.retrofit2:retrofit:3.0.0'
+    implementation 'com.squareup.retrofit2:converter-gson:3.0.0'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.7.0'
+    implementation 'com.google.android.material:material:1.13.0'
+    implementation 'androidx.recyclerview:recyclerview:1.4.0'
+    implementation 'androidx.cardview:cardview:1.0.0'
+    implementation 'com.google.firebase:firebase-core:21.1.1'
+    implementation 'com.google.firebase:firebase-database:22.0.0'
+    implementation 'com.firebaseui:firebase-ui-database:9.0.0'
+    implementation 'com.squareup.picasso:picasso:2.71828'
+    implementation 'com.google.code.gson:gson:2.13.2'
+    implementation 'com.google.firebase:firebase-auth:24.0.1'
+    implementation 'com.squareup.okhttp3:logging-interceptor:5.1.0'
+    implementation 'com.squareup.okhttp3:okhttp:5.1.0'
+    implementation 'com.nostra13.universalimageloader:universal-image-loader:1.9.5'
+    implementation 'com.squareup.retrofit2:converter-scalars:3.0.0'
+    implementation 'com.github.bumptech.glide:glide:5.0.5'
+    annotationProcessor 'com.github.bumptech.glide:compiler:5.0.5'
+    implementation "com.github.firdausmaulan:GlideSlider:1.6.1"
+
+    implementation 'com.github.PierfrancescoSoffritti:AndroidYouTubePlayer:7.0.1'
+
+    androidTestImplementation 'com.android.support.test:runner:1.0.2'
+
+    implementation 'com.android.support.constraint:constraint-layout:2.0.4'
+    androidTestImplementation 'com.android.support.test.espresso:espresso-core:3.0.2'
+}
+apply plugin: 'com.google.gms.google-services'
